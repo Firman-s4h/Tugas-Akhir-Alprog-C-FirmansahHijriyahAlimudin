@@ -1,5 +1,5 @@
 # Usulan Masalah 
-- **Judul Proyek:** SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
+- **Judul Proyek:** SIPEKA BETE - Sistem Pemantau Kurs Asing Berbasis Terminal
 - **Nama Lengkap:** Firmansah Hijriyah Alimudin
 - **Kelas:** MKB-1B
 
