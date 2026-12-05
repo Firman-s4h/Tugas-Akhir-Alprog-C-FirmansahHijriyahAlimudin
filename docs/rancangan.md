@@ -2,8 +2,7 @@
 ## SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
 - **Nama Lengkap:** Firmansah Hijriyah Alimudin
-- **Kelas:** [Isi Kelas Anda]
-- **Mata Kuliah:** Algoritma dan Pemrograman C
+- **Kelas:** MKB-1B
 
 ---
 
