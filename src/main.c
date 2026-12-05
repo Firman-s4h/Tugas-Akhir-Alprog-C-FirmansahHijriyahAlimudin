@@ -1,5 +1,5 @@
 //copy perintah di bawah ini dan paste ke terminal ketika di-run
-// gcc "Tugas Akhir.c" -o program && ./program
+// gcc "Tugas Akhir.c" -o program && ./program 
 
 #include <stdio.h>
 #include <string.h>
