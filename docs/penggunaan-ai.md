@@ -1,5 +1,6 @@
 # Pernyataan Penggunaan AI
 ## SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
+
 Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah diskusi brainstorming pemilihan topik baru agar tidak bentrok dengan mahasiswa lain, perancangan struktur kode bahasa C yang ringkas di bawah 200 baris hanya menggunakan pustaka stdio.h, perbaikan kendala kompilasi di terminal Ubuntu, serta perapian struktur dokumentasi; bagian yang terpengaruh adalah perancangan struktur struct KursValas, fungsi manipulasi teks berbasis kode ASCII, fungsi validasi input, implementasi algoritma Bubble Sort dan Linear Search, serta kerangka dokumentasi; kontribusi saya adalah menentukan topik akhir SIPEKA BETE, merumuskan kebutuhan fitur dan data simulasi kurs, mengompilasi serta menguji langsung seluruh skenario program di VS Code pada lingkungan Ubuntu, memverifikasi hasil perhitungan matematika konversi dan persentase perubahan kurs, serta menyusun penyesuaian akhir seluruh dokumentasi; dan cara saya memeriksa hasilnya adalah dengan mengompilasi kode menggunakan gcc -Wall -Wextra tanpa peringatan error, menjalankan seluruh menu secara manual di terminal lokal, mencocokkan keluaran persentase dan konversi program dengan perhitungan kalkulator mandiri, serta menguji kasus batas seperti data kosong dan input tidak valid.
 ---
 
