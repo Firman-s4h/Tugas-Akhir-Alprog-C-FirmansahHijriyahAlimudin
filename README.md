@@ -61,9 +61,8 @@ gcc -Wall -Wextra src/main.c -o program
 ### Contoh Penggunaan *
 - Pilih menu 1 untuk menambahkan data mata uang, seperti nama mata uang, kode, id, atau nama singkat mata uang, dan nilainya terhadap rupiah.
 - Pilih menu 2 untuk menampilkan semua daftar kurs (untuk kodingan saya sudah ditambahkan 5 kurs asing dasar).
-- Pilih menu 3 untuk menampilkan hasil analisa pergerakan dan simulasi konversi rupiah, anda bisa mengecek rekapitulasi & analisis pergerakan pasar valas dan simulasi konversi nominal rupiah ke semua valas.
-- Pilih menu 4 untuk mengurutkan daftar kurs, dapat mengurutkan dari: Nilai Kurs Hari Ini Tertinggi ke Terendah
-                                                                      Penguatan Rupiah Terbesar (Perubahan Terendah ke Tertinggi).
+- Pilih menu 3 untuk menampilkan hasil analisa pergerakan dan simulasi konversi rupiah, anda bisa mengecek rekapitulasi & analisis pergerakan pasar valas atau simulasi konversi nominal rupiah ke semua valas.
+- Pilih menu 4 untuk mengurutkan daftar kurs, dapat mengurutkan dari: nilai kurs hari ini (tertinggi ke terendah) atau penguatan rupiah terbesar (perubahan terendah ke tertinggi).
 - Pilih menu 5 untuk mencari kurs mata uang, menggunkan kode mata uang.
 - Pilih menu 6 untuk membuang atau menghapus semua data mata uang.
 - Pilih menu 0 untuk keluar dari program.
