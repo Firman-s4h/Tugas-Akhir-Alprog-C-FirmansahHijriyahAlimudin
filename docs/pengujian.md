@@ -1,9 +1,10 @@
 # Dokumentasi Pengujian Program
 ## SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
-- **Nama Lengkap:** Firmansah Hijriyah Alimudin
-- **Kelas:** MKB-1B
-- **Operating Ssytem:** Ubuntu Linux, Compiler GCC (`gcc -Wall -Wextra src/main.c -o program`)
+- Nama Lengkap: Firmansah Hijriyah Alimudin
+- Kelas: MKB-1B
+- Operating System: Ubuntu Linux
+- Compiler:  Compiler GCC (`gcc -Wall -Wextra src/main.c -o program`)
 
 ---
 
