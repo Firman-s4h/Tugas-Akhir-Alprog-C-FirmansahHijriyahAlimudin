@@ -1,8 +1,8 @@
 # Catatan Proses Pengembangan
 ## SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
-- **Nama Lengkap:** Firmansah Hijriyah Alimudin
-- **Kelas:** MKB-1B
+- Nama Lengkap: Firmansah Hijriyah Alimudin
+- Kelas: MKB-1B
 
 ---
 
