@@ -39,12 +39,12 @@ SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa 
 
 | Konsep Pemrograman | Implementasi dan Nama Elemen | Lokasi Berkas |
 | :--- | :--- | :--- |
-| struct dan array of struct | typedef struct { ... } KursValas; dan KursValas daftar[MAX_KURS]; (kapasitas 30, dilengkapi 5 data contoh awal pada muatDataContoh()) | src/main.c |
-| Fungsi Modular (minimal 4 fungsi) | 14 fungsi buatan sendiri di luar main(): clearBuffer(), salinTeks(), samaTeks(), inputTeks(), inputTeksWajib(), inputAngkaPositif(), cocokTeks(), evaluasiKurs(), muatDataContoh(), tampilkanKurs(), tambahKurs(), analisisDanSimulasi(), urutkanKurs(), dan cariKurs() | src/main.c |
-| Pengolahan Data Bermakna | evaluasiKurs() untuk menghitung selisih Rupiah, persentase perubahan, dan status (MENGUAT/MELEMAH/STABIL), serta analisisDanSimulasi() untuk rekap tren pasar dan simulasi konversi | src/main.c |
-| Algoritma Sorting Manual | urutkanKurs() menggunakan algoritma Bubble Sort manual dengan optimasi penghentian dini (tukar) tanpa fungsi pustaka bawaan | src/main.c |
-| Algoritma Searching Manual | cariKurs() menggunakan algoritma Linear Search manual dengan pencocokan substring case-insensitive (cocokTeks()) | src/main.c |
-| Validasi dan Menu Berulang | Perulangan menu utama do-while di dalam main(), pembersihan buffer (clearBuffer()), serta validasi input wajib, angka positif, dan batas array | src/main.c |
+| struct dan array of struct | typedef struct { ... } KursValas; dan KursValas daftar[MAX_KURS]; (kapasitas 30, dilengkapi 5 data contoh awal pada muatDataContoh()) | [src/main.c](src/main.c) |
+| Fungsi Modular (minimal 4 fungsi) | 14 fungsi buatan sendiri di luar main(): clearBuffer(), salinTeks(), samaTeks(), inputTeks(), inputTeksWajib(), inputAngkaPositif(), cocokTeks(), evaluasiKurs(), muatDataContoh(), tampilkanKurs(), tambahKurs(), analisisDanSimulasi(), urutkanKurs(), dan cariKurs() | [src/main.c](src/main.c) |
+| Pengolahan Data Bermakna | evaluasiKurs() untuk menghitung selisih Rupiah, persentase perubahan, dan status (MENGUAT/MELEMAH/STABIL), serta analisisDanSimulasi() untuk rekap tren pasar dan simulasi konversi | [src/main.c](src/main.c) |
+| Algoritma Sorting Manual | urutkanKurs() menggunakan algoritma Bubble Sort manual dengan optimasi penghentian dini (tukar) tanpa fungsi pustaka bawaan | [src/main.c](src/main.c) |
+| Algoritma Searching Manual | cariKurs() menggunakan algoritma Linear Search manual dengan pencocokan substring case-insensitive (cocokTeks()) | [src/main.c](src/main.c) |
+| Validasi dan Menu Berulang | Perulangan menu utama do-while di dalam main(), pembersihan buffer (clearBuffer()), serta validasi input wajib, angka positif, dan batas array | [src/main.c](src/main.c) |
 
 ---
 
