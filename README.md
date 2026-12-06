@@ -92,12 +92,12 @@ selain itu ada contoh lain seperti menambahkan data pada pilihan menu 1, mengana
 
 Seluruh dokumen pendukung pengembangan proyek tersimpan di dalam folder docs/:
 
-- [Usulan Masalah (docs/usulan-masalah.md)](docs/usulan-masalah.md)
-- [Rancangan Program (docs/rancangan.md)](docs/rancangan.md)
-- [Laporan Akhir (docs/laporan.md)](docs/laporan.md)
-- [Dokumentasi Pengujian (docs/pengujian.md)](docs/pengujian.md)
-- [Catatan Proses (docs/catatan-proses.md)](docs/catatan-proses.md)
-- [Pernyataan Penggunaan AI (docs/penggunaan-ai.md)](docs/penggunaan-ai.md)
+- [Usulan Masalah](docs/usulan-masalah.md)
+- [Rancangan Program](docs/rancangan.md)
+- [Laporan Akhir](docs/laporan.md)
+- [Dokumentasi Pengujian](docs/pengujian.md)
+- [Catatan Proses](docs/catatan-proses.md)
+- [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
 
 ---
 
