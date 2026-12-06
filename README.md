@@ -33,7 +33,7 @@ SIPEKA BETE adalah program berbasis terminal (*Command Line Interface (CLI)*) be
 - Cari Kurs Mata Uang (*Linear Search*): Mencari data mata uang berdasarkan kode ISO (misal `USD`, `JPY`) maupun potongan nama mata uang tanpa membedakan huruf besar/kecil.
 - Kosongkan Semua Data (*Reset*): Menghapus seluruh data di memori untuk memulai pencatatan baru dari awal atau menguji perilaku program saat data kosong.
 
-### Pemetaan Konsep ke Kode Program
+### Pemetaan Konsep ke Kode Program *
 
 | Konsep Pemrograman | Implementasi & Nama Elemen | Lokasi Berkas |
 | :--- | :--- | :--- |
@@ -46,12 +46,12 @@ SIPEKA BETE adalah program berbasis terminal (*Command Line Interface (CLI)*) be
 
 ---
 
-### Spesifikasi Lingkungan
-- *Sistem Operasi: Ubuntu Linux (dapat juga dikompilasi di distribusi Linux lain, macOS, maupun Windows dengan MinGW/GCC)
-- *Compiler: GCC (*GNU Compiler Collection*)
+### Spesifikasi Lingkungan *
+- Sistem Operasi: Ubuntu Linux (dapat juga dikompilasi di distribusi Linux lain, macOS, maupun Windows dengan MinGW/GCC)
+- Compiler: GCC (*GNU Compiler Collection*)
 
-### Perintah Kompilasi dan Eksekusi
-* Buka terminal pada direktori utama repositori ini, lalu jalankan perintah berikut:
+### Perintah Kompilasi dan Eksekusi *
+Buka terminal pada direktori utama repositori ini, lalu jalankan perintah berikut:
 
 ```bash
 gcc -Wall -Wextra src/main.c -o program
