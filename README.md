@@ -24,14 +24,14 @@ SIPEKA BETE adalah program berbasis terminal (*Command Line Interface (CLI)*) be
 ---
 
 ### Fitur Utama Program *
-- *Tambah Data Kurs Mata Uang: Menambahkan data valas baru lengkap dengan validasi kode mata uang (tidak boleh kosong atau duplikat) serta validasi nilai kurs (harus bernilai positif).
-- *Tampilkan Semua Daftar Kurs: Menampilkan seluruh data kurs yang tersimpan dalam bentuk tabel rapi beserta selisih Rupiah, persentase perubahan, dan status posisi Rupiah.
-- *Analisis Pergerakan & Simulasi Konversi Rupiah:
-- Rekapitulasi Pasar Valas: Menghitung jumlah mata uang di mana Rupiah sedang menguat, melemah, atau stabil, rata-rata persentase perubahan, serta mengidentifikasi valas dengan penguatan dan pelemahan Rupiah paling tajam.
-- *Simulasi Konversi Multi-Valas: Menghitung perkiraan nilai yang diperoleh dari satu nominal Rupiah ke seluruh mata uang asing yang terdaftar sekaligus membandingkannya dengan nilai kemarin.
-- *Urutkan Daftar Kurs (*Bubble Sort*): Mengurutkan daftar kurs berdasarkan nilai kurs hari ini tertinggi ke terendah, atau berdasarkan penguatan Rupiah terbesar.
-- *Cari Kurs Mata Uang (*Linear Search*): Mencari data mata uang berdasarkan kode ISO (misal `USD`, `JPY`) maupun potongan nama mata uang tanpa membedakan huruf besar/kecil.
-- *Kosongkan Semua Data (*Reset*): Menghapus seluruh data di memori untuk memulai pencatatan baru dari awal atau menguji perilaku program saat data kosong.
+- Tambah Data Kurs Mata Uang: Menambahkan data valas baru lengkap dengan validasi kode mata uang (tidak boleh kosong atau duplikat) serta validasi nilai kurs (harus bernilai positif).
+- Tampilkan Semua Daftar Kurs: Menampilkan seluruh data kurs yang tersimpan dalam bentuk tabel rapi beserta selisih Rupiah, persentase perubahan, dan status posisi Rupiah.
+- Analisis Pergerakan & Simulasi Konversi Rupiah:
+  - Rekapitulasi Pasar Valas: Menghitung jumlah mata uang di mana Rupiah sedang menguat, melemah, atau stabil, rata-rata persentase perubahan, serta mengidentifikasi valas dengan penguatan dan pelemahan Rupiah paling tajam.
+  - *Simulasi Konversi Multi-Valas: Menghitung perkiraan nilai yang diperoleh dari satu nominal Rupiah ke seluruh mata uang asing yang terdaftar sekaligus membandingkannya dengan nilai kemarin.
+- Urutkan Daftar Kurs (*Bubble Sort*): Mengurutkan daftar kurs berdasarkan nilai kurs hari ini tertinggi ke terendah, atau berdasarkan penguatan Rupiah terbesar.
+- Cari Kurs Mata Uang (*Linear Search*): Mencari data mata uang berdasarkan kode ISO (misal `USD`, `JPY`) maupun potongan nama mata uang tanpa membedakan huruf besar/kecil.
+- Kosongkan Semua Data (*Reset*): Menghapus seluruh data di memori untuk memulai pencatatan baru dari awal atau menguji perilaku program saat data kosong.
 
 ### Pemetaan Konsep ke Kode Program
 
