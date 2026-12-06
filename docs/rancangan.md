@@ -1,12 +1,12 @@
 # Rancangan Program
 ## SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
-- **Nama Lengkap:** Firmansah Hijriyah Alimudin
-- **Kelas:** MKB-1B
+- Nama Lengkap: Firmansah Hijriyah Alimudin
+- Kelas: MKB-1B
 
 ---
 
-## 1. *Pseudocode* Alur Utama dan Algoritma Program
+## 1. Pseudocode Alur Utama dan Algoritma Program
 
 ```text
 ALGORITMA SIPEKA_BETE
@@ -193,7 +193,7 @@ Program menggunakan tipe data bentukan `struct KursValas` yang disimpan dalam ar
 
 ## 3. Daftar Fungsi dan Pembagian Tanggung Jawab
 
-Selain fungsi `main()` yang mengatur perulangan menu utama menggunakan `do-while`, program dipecah menjadi **12 fungsi modular**:
+Selain fungsi `main()` yang mengatur perulangan menu utama menggunakan `do-while`, program dipecah menjadi 12 fungsi modular:
 
 1. **`bersihkanBuffer()`**: Membersihkan sisa karakter pada *input buffer* (`stdin`) hingga karakter baris baru (`\n`) agar pembacaan input berikutnya tidak terlewati.
 2. **`bacaStringAman()`**: Membaca input teks menggunakan `fgets()` secara aman dan menghapus karakter `\n` di akhir string.
@@ -210,7 +210,7 @@ Selain fungsi `main()` yang mengatur perulangan menu utama menggunakan `do-while
 
 ---
 
-## 4. Kendala Awal Purwarupa dan Upaya Perbaikannya
+## 4. Kendala Awal Prototype dan Upaya Perbaikannya
 
-- **Kendala yang Dihadapi:** Saat menguji purwarupa awal program di VS Code pada sistem operasi Ubuntu, muncul dua kendala teknis. Pertama, input teks untuk nama mata uang pada menu tambah data (`tambahKurs`) sering terlewati secara otomatis setelah pengguna mengetikkan angka pilihan menu karena karakter *newline* (`\n`) dari `scanf()` masih tertinggal di dalam *buffer* `stdin` dan langsung terbaca oleh `fgets()`. Kedua, saat awal mencoba kompilasi dengan nama file yang mengandung spasi, *compiler* `gcc` gagal memproses file karena menganggap spasi sebagai pemisah argumen.
-- **Upaya Perbaikan:** Membuat fungsi bantu `bersihkanBuffer()` untuk mengosongkan sisa karakter pada `stdin` setiap selesai menggunakan `scanf()`, membungkus pembacaan string dengan `bacaStringAman()`, serta menamai berkas kode sumber tanpa spasi (`src/main.c`). Setelah perbaikan tersebut, proses kompilasi dan alur input berjalan lancar tanpa hambatan.
+- Kendala yang Dihadapi: Saat menguji purwarupa awal program di VS Code pada sistem operasi Ubuntu, muncul dua kendala teknis. Pertama, input teks untuk nama mata uang pada menu tambah data (`tambahKurs`) sering terlewati secara otomatis setelah pengguna mengetikkan angka pilihan menu karena karakter *newline* (`\n`) dari `scanf()` masih tertinggal di dalam *buffer* `stdin` dan langsung terbaca oleh `fgets()`. Kedua, saat awal mencoba kompilasi dengan nama file yang mengandung spasi, *compiler* `gcc` gagal memproses file karena menganggap spasi sebagai pemisah argumen.
+- Upaya Perbaikan: Membuat fungsi bantu `bersihkanBuffer()` untuk mengosongkan sisa karakter pada `stdin` setiap selesai menggunakan `scanf()`, membungkus pembacaan string dengan `bacaStringAman()`, serta menamai berkas kode sumber tanpa spasi (`src/main.c`). Setelah perbaikan tersebut, proses kompilasi dan alur input berjalan lancar tanpa hambatan.
