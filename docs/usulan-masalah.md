@@ -6,7 +6,7 @@
 ---
 
 ## 1. Konteks dan Calon Pengguna
-Masalah ini terjadi dalam aktivitas transaksi digital lintas negara maupun persiapan perjalanan ke luar negeri yang dilakukan secara mandiri dari rumah atau lingkungan kampus. Calon pengguna utama program ini adalah **mahasiswa dan masyarakat umum** yang sesekali bertransaksi menggunakan mata uang asing—seperti membeli perangkat lunak, membayar langganan layanan digital, berbelanja barang impor berdenominasi Dolar (USD) atau Yen (JPY), maupun menyiapkan uang saku sebelum bepergian ke negara tetangga (seperti Singapura atau Malaysia).
+Masalah ini terjadi dalam aktivitas transaksi digital lintas negara maupun persiapan perjalanan ke luar negeri yang dilakukan secara mandiri dari rumah atau lingkungan kampus. Calon pengguna utama program ini adalah mahasiswa dan masyarakat umum yang sesekali bertransaksi menggunakan mata uang asing—seperti membeli perangkat lunak, membayar langganan layanan digital, berbelanja barang impor berdenominasi Dolar (USD) atau Yen (JPY), maupun menyiapkan uang saku sebelum bepergian ke negara tetangga (seperti Singapura atau Malaysia).
 
 ## 2. Masalah dan Cara Penanganan Saat Ini
 Pengguna yang ingin bertransaksi dengan mata uang asing sering kali kesulitan menilai apakah momen saat ini tepat untuk menukarkan Rupiah (IDR). Jika hanya melihat satu angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit mengetahui seberapa besar persentase penguatan atau pelemahan Rupiah. Selama ini, pengguna hanya mengecek kurs melalui mesin pencari lalu menghitung perkiraan konversi satu per satu menggunakan kalkulator biasa, sehingga kurang praktis ketika ingin membandingkan beberapa mata uang sekaligus dan rawan salah hitung.
@@ -15,7 +15,7 @@ Pengguna yang ingin bertransaksi dengan mata uang asing sering kali kesulitan me
 Berdasarkan pengamatan dan percakapan singkat dengan dua rekan mahasiswa yang sering membeli gim dan barang hobi dari luar negeri, mereka mengeluhkan bahwa nominal tagihan dalam Rupiah sering kali terasa lebih mahal dari perkiraan karena tidak memantau tren kenaikan kurs valas dalam dua hari terakhir. Mereka membutuhkan alat pencatat sederhana yang bisa langsung menghitung persentase perubahan kurs serta mensimulasikan berapa mata uang asing yang didapat dari sejumlah uang Rupiah yang mereka miliki.
 
 ## 4. Solusi dan Manfaat Program
-Program **SIPEKA BETE** hadir sebagai aplikasi terminal berbasis bahasa C untuk mencatat data kurs harian beberapa mata uang asing terhadap Rupiah. Program ini secara otomatis menghitung selisih nominal Rupiah, persentase perubahan kurs, serta menentukan status posisi Rupiah (`MENGUAT`, `MELEMAH`, atau `STABIL`). Selain itu, program menyediakan rekapitulasi mata uang dengan pergerakan paling tajam dan fitur simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus.
+Program SIPEKA BETE hadir sebagai aplikasi terminal berbasis bahasa C untuk mencatat data kurs harian beberapa mata uang asing terhadap Rupiah. Program ini secara otomatis menghitung selisih nominal Rupiah, persentase perubahan kurs, serta menentukan status posisi Rupiah (`MENGUAT`, `MELEMAH`, atau `STABIL`). Selain itu, program menyediakan rekapitulasi mata uang dengan pergerakan paling tajam dan fitur simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus.
 
 ## 5. Batasan Proyek
 Agar ruang lingkup proyek tetap realistis dan sesuai ketentuan tugas, program dibatasi pada hal-hal berikut:
