@@ -73,7 +73,9 @@ PROGRAM SIPEKA BETE: PEMANTAU KURS ASING
 5. Cari Kurs (Linear Search)
 6. Reset Data
 0. Keluar
-Pilih menu (0-6): 2
+Pilih menu (0-6): 2 //sebagai input
+
+//output:
 
 No  | Kode  | Nama Mata Uang          | Kurs Kemarin  | Kurs Hari Ini | Selisih     | Ubah (%) | Status
 ----------------------------------------------------------------------------------------------------
