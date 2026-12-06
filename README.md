@@ -1,56 +1,60 @@
+# SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
-# SIPEKA BETE - Sistem Pemantau Kurs Asing Berbasis Terminal
-
-*Nama: Firmansah Hijriyah Alimudin 
-*Kelas: MKB-1B
-
----
-
-### Ringkasan Masalah *
-Mahasiswa maupun masyarakat umum yang sesekali melakukan transaksi lintas mata uang—seperti membeli barang impor, berlangganan layanan digital berdenominasi Dolar atau Yen, maupun menyiapkan uang saku perjalanan ke luar negeri—sering kali kesulitan membaca pergerakan nilai tukar Rupiah secara praktis. Jika hanya melihat angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit menilai apakah posisi Rupiah sedang menguat atau melemah. Selain itu, menghitung perkiraan hasil penukaran Rupiah ke beberapa mata uang asing secara manual memakan waktu dan rawan salah hitung.
-
-### Calon Pengguna *
-Mahasiswa, pelaku transaksi digital internasional, serta calon wisatawan yang membutuhkan pencatatan sederhana untuk memantau perubahan kurs valuta asing terhadap Rupiah (IDR) sebelum melakukan penukaran atau pembayaran.
-
-### Solusi *
-SIPEKA BETE adalah program berbasis terminal (*Command Line Interface (CLI)*) berbahasa C yang membantu pengguna mencatat dan mengevaluasi perubahan kurs harian berbagai mata uang asing terhadap Rupiah. Program ini secara otomatis menghitung selisih nominal, persentase perubahan, serta menentukan posisi Rupiah (`MENGUAT`, `MELEMAH`, atau `STABIL`). Pengguna juga dapat melihat rangkuman pergerakan pasar harian, melakukan simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus, serta mengurutkan dan mencari data kurs dengan cepat.
-
-### Batasan *
-1. Program berjalan secara luring (*offline*) di terminal tanpa koneksi internet, sehingga data kurs tidak diambil secara *real-time* dari server perbankan dan dimasukkan secara manual menggunakan data simulasi.
-2. Penyimpanan data bersifat sementara di dalam memori (RAM) selama program dijalankan dan akan kembali ke data awal saat program ditutup.
-3. Kapasitas maksimal data yang dapat ditampung adalah 30 mata uang asing (`MAX_KURS = 30`).
-4. Acuan nilai tukar menggunakan satu nilai kurs harian (tidak memisahkan selisih kurs jual dan kurs beli *money changer*).
+- Nama Lengkap: Firmansah Hijriyah Alimudin
+- Kelas: MKB-1B
 
 ---
 
-### Fitur Utama Program *
-- Tambah Data Kurs Mata Uang: Menambahkan data valas baru lengkap dengan validasi kode mata uang (tidak boleh kosong atau duplikat) serta validasi nilai kurs (harus bernilai positif).
-- Tampilkan Semua Daftar Kurs: Menampilkan seluruh data kurs yang tersimpan dalam bentuk tabel rapi beserta selisih Rupiah, persentase perubahan, dan status posisi Rupiah.
-- Analisis Pergerakan & Simulasi Konversi Rupiah:
-  - Rekapitulasi Pasar Valas: Menghitung jumlah mata uang di mana Rupiah sedang menguat, melemah, atau stabil, rata-rata persentase perubahan, serta mengidentifikasi valas dengan penguatan dan pelemahan Rupiah paling tajam.
-  - *Simulasi Konversi Multi-Valas: Menghitung perkiraan nilai yang diperoleh dari satu nominal Rupiah ke seluruh mata uang asing yang terdaftar sekaligus membandingkannya dengan nilai kemarin.
-- Urutkan Daftar Kurs: Mengurutkan daftar kurs berdasarkan nilai kurs hari ini tertinggi ke terendah, atau berdasarkan penguatan Rupiah terbesar.
-- Cari Kurs Mata Uang: Mencari data mata uang berdasarkan kode ISO (misal `USD`, `JPY`) maupun potongan nama mata uang tanpa membedakan huruf besar/kecil.
-- Kosongkan Semua Data (*Reset*): Menghapus seluruh data di memori untuk memulai pencatatan baru dari awal atau menguji perilaku program saat data kosong.
+### Ringkasan Masalah
+Mahasiswa maupun masyarakat umum yang sesekali bertransaksi lintas mata uang—seperti membeli perangkat lunak, berlangganan layanan digital berdenominasi Dolar atau Yen, membeli barang impor, maupun menyiapkan dana perjalanan ke luar negeri—sering kali kesulitan menilai pergerakan nilai tukar Rupiah secara praktis. Jika hanya melihat satu angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit mengetahui apakah posisi Rupiah sedang menguat atau melemah. Selain itu, menghitung perkiraan hasil penukaran Rupiah ke beberapa mata uang asing secara manual memakan waktu dan rawan salah hitung.
 
-### Pemetaan Konsep ke Kode Program *
+### Calon Pengguna
+- Mahasiswa
+- Calon Wisatawan
+- Pelaku Transaksi Digital
 
-| Konsep Pemrograman | Implementasi & Nama Elemen | Lokasi Berkas |
+### Solusi yang Ditawarkan
+SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa C yang membantu pengguna mencatat dan mengevaluasi perubahan kurs harian berbagai mata uang asing terhadap Rupiah. Program secara otomatis menghitung selisih nominal, persentase perubahan, serta menentukan posisi Rupiah (MENGUAT, MELEMAH, atau STABIL). Pengguna juga dapat melihat rekapitulasi pergerakan pasar harian, menjalankan simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus, serta mengurutkan dan mencari data kurs dengan cepat.
+
+### Batasan Program
+1. Program berjalan secara luring (offline) di terminal tanpa koneksi internet atau basis data, sehingga nilai kurs diinput secara manual menggunakan data simulasi.
+2. Penyimpanan data bersifat sementara di dalam memori utama (RAM) selama program dijalankan dan akan kembali ke 5 data awal saat program ditutup.
+3. Kapasitas maksimal penyimpanan dibatasi sebanyak 30 mata uang asing (MAX_KURS = 30).
+4. Acuan nilai tukar menggunakan satu nilai kurs harian untuk setiap valas (tidak memisahkan selisih kurs jual dan kurs beli).
+
+---
+
+### Fitur Utama Program
+1. Tambah Data Kurs: Menambahkan data mata uang asing baru lengkap dengan validasi kode valas (tidak boleh kosong atau duplikat) serta validasi nilai kurs (harus bernilai positif).
+2. Tampilkan Daftar Kurs: Menampilkan seluruh data kurs yang tersimpan dalam format tabel rapi beserta selisih Rupiah, persentase perubahan, dan status posisi Rupiah.
+3. Analisis dan Simulasi Konversi:
+   - Rekap Pergerakan Pasar: Menghitung jumlah valas dengan posisi Rupiah menguat, melemah, atau stabil, rata-rata persentase perubahan, serta mengidentifikasi valas dengan penguatan dan pelemahan Rupiah terbesar.
+   - Simulasi Konversi Rupiah: Menghitung perkiraan nilai yang diperoleh dari satu nominal Rupiah ke seluruh mata uang asing yang terdaftar sekaligus membandingkannya dengan nilai kemarin.
+4. Urutkan Kurs (Bubble Sort): Mengurutkan daftar kurs secara manual berdasarkan kurs hari ini tertinggi atau berdasarkan penguatan Rupiah terbesar.
+5. Cari Kurs (Linear Search): Mencari data mata uang secara manual berdasarkan kode ISO (misal USD, JPY) maupun potongan nama mata uang tanpa membedakan huruf besar dan kecil.
+6. Reset Data: Mengosongkan seluruh data di memori untuk memulai pencatatan baru atau menguji kondisi data kosong.
+7. Keluar: Mengakhiri perulangan menu dan menutup program.
+
+### Pemetaan Konsep ke Kode Program
+
+| Konsep Pemrograman | Implementasi dan Nama Elemen | Lokasi Berkas |
 | :--- | :--- | :--- |
-| `struct` & `array of struct` | `typedef struct { ... } KursValas;` dan `KursValas daftar_kurs[MAX_KURS];` (kapasitas 30, dilengkapi 5 data contoh awal pada `muatDataContoh()`) | `src/main.c` |
-| Fungsi Modular ($\ge 4$ fungsi) | 12 fungsi terpisah di luar `main()`: `evaluasiKurs()`, `muatDataContoh()`, `tambahKurs()`, `tampilkanKurs()`, `analisisDanSimulasiKurs()`, `urutkanKurs()`, `cariKurs()`, serta 5 fungsi bantu validasi dan pengolahan teks (`bersihkanBuffer()`, `bacaStringAman()`, `ubahKeKapital()`, `mengandungIgnoreCase()`, `cekDuplikatKode()`) | `src/main.c` |
-| Pengolahan Data | `evaluasiKurs()` untuk menghitung selisih, persentase perubahan, dan label status (`MENGUAT`/`MELEMAH`/`STABIL`), serta `analisisDanSimulasiKurs()` untuk rekap tren dan simulasi konversi | `src/main.c` |
-| Algoritma Sorting Manual | `urutkanKurs()` menggunakan algoritma **Bubble Sort** manual dengan optimasi penghentian dini (`ada_pertukaran`) tanpa fungsi pustaka `qsort()` | `src/main.c` |
-| Algoritma Searching | `cariKurs()` menggunakan algoritma **Linear Search** manual berbasis pencocokan *substring* *case-insensitive* (`mengandungIgnoreCase()`) tanpa `bsearch()` | `src/main.c` |
-| Validasi & Perulangan | Perulangan menu utama `do-while` di dalam `main()`, pembersihan *input buffer* (`bersihkanBuffer()`), dan pengecekan batas *array* maupun rentang input | `src/main.c` |
+| struct dan array of struct | typedef struct { ... } KursValas; dan KursValas daftar[MAX_KURS]; (kapasitas 30, dilengkapi 5 data contoh awal pada muatDataContoh()) | src/main.c |
+| Fungsi Modular (minimal 4 fungsi) | 14 fungsi buatan sendiri di luar main(): clearBuffer(), salinTeks(), samaTeks(), inputTeks(), inputTeksWajib(), inputAngkaPositif(), cocokTeks(), evaluasiKurs(), muatDataContoh(), tampilkanKurs(), tambahKurs(), analisisDanSimulasi(), urutkanKurs(), dan cariKurs() | src/main.c |
+| Pengolahan Data Bermakna | evaluasiKurs() untuk menghitung selisih Rupiah, persentase perubahan, dan status (MENGUAT/MELEMAH/STABIL), serta analisisDanSimulasi() untuk rekap tren pasar dan simulasi konversi | src/main.c |
+| Algoritma Sorting Manual | urutkanKurs() menggunakan algoritma Bubble Sort manual dengan optimasi penghentian dini (tukar) tanpa fungsi pustaka bawaan | src/main.c |
+| Algoritma Searching Manual | cariKurs() menggunakan algoritma Linear Search manual dengan pencocokan substring case-insensitive (cocokTeks()) | src/main.c |
+| Validasi dan Menu Berulang | Perulangan menu utama do-while di dalam main(), pembersihan buffer (clearBuffer()), serta validasi input wajib, angka positif, dan batas array | src/main.c |
 
 ---
 
-### Spesifikasi Lingkungan *
-- Sistem Operasi: Ubuntu Linux (dapat juga dikompilasi di distribusi Linux lain, macOS, maupun Windows dengan compiler MinGW/GCC)
-- Compiler: GCC (*GNU Compiler Collection*)
+## 3. Lingkungan Pengujian dan Cara Menjalankan Program
 
-### Perintah Kompilasi dan Eksekusi *
+### Spesifikasi Lingkungan
+- Sistem Operasi: Ubuntu Linux (kompatibel juga dengan distribusi Linux lain, macOS, maupun Windows dengan GCC/MinGW)
+- Compiler: GCC (GNU Compiler Collection)
+
+### Perintah Kompilasi dan Eksekusi
 Buka terminal pada direktori utama repositori ini, lalu jalankan perintah berikut:
 
 ```bash
@@ -58,13 +62,52 @@ gcc -Wall -Wextra src/main.c -o program
 ./program
 ```
 
-### Contoh Penggunaan *
-- Pilih menu 1 untuk menambahkan data mata uang, seperti nama mata uang, kode, id, atau nama singkat mata uang, dan nilainya terhadap rupiah.
-- Pilih menu 2 untuk menampilkan semua daftar kurs (untuk kodingan saya sudah ditambahkan 5 kurs asing dasar).
-- Pilih menu 3 untuk menampilkan hasil analisa pergerakan dan simulasi konversi rupiah, anda bisa mengecek rekapitulasi & analisis pergerakan pasar valas atau simulasi konversi nominal rupiah ke semua valas.
-- Pilih menu 4 untuk mengurutkan daftar kurs, dapat mengurutkan dari: nilai kurs hari ini (tertinggi ke terendah) atau penguatan rupiah terbesar (perubahan terendah ke tertinggi).
-- Pilih menu 5 untuk mencari kurs mata uang, menggunkan kode mata uang.
-- Pilih menu 6 untuk membuang atau menghapus semua data mata uang.
-- Pilih menu 0 untuk keluar dari program.
+### Contoh Penggunaan di Terminal
 
-### Keterbatasan Program
+```text
+=== SIPEKA BETE: PEMANTAU KURS ASING ===
+1. Tambah Data Kurs
+2. Tampilkan Daftar Kurs
+3. Analisis & Simulasi Konversi
+4. Urutkan Kurs (Bubble Sort)
+5. Cari Kurs (Linear Search)
+6. Reset Data
+0. Keluar
+Pilih menu (0-6): 2
+
+====================================================================================================
+No  | Kode  | Nama Mata Uang          | Kurs Kemarin  | Kurs Hari Ini | Selisih     | Ubah (%) | Status
+----------------------------------------------------------------------------------------------------
+1   | USD   | Dolar Amerika Serikat   | Rp   15950.00 | Rp   15820.00 |     -130.00 |   -0.82% | MENGUAT
+2   | JPY   | Yen Jepang              | Rp     104.50 | Rp     106.20 |       +1.70 |   +1.63% | MELEMAH
+3   | EUR   | Euro Uni Eropa          | Rp   17200.00 | Rp   17050.00 |     -150.00 |   -0.87% | MENGUAT
+4   | SGD   | Dolar Singapura         | Rp   11850.00 | Rp   11850.00 |       +0.00 |   +0.00% | STABIL
+5   | MYR   | Ringgit Malaysia        | Rp    3580.00 | Rp    3620.00 |      +40.00 |   +1.12% | MELEMAH
+====================================================================================================
+```
+contoh di atas adalah untuk menampilkan daftar kurs dari data yang sudah diinput, dengan catatan 5 data di atas otomatis langsung ada ya karena memang disengaja.
+selain itu ada contoh lain seperti menambahkan data pada pilihan menu 1, menganalisis dan melakukan simulasi konversi pada menu 3, mengurutkan kurs pada pilihan menu 4, mencari kurs pada pilihan menu 5, reset atau menghapus semua data pada pilihan menu 6, dan keluar dari program pada pilihan menu 0.
+
+---
+
+Seluruh dokumen pendukung pengembangan proyek tersimpan di dalam folder docs/:
+
+- [Usulan Masalah (docs/usulan-masalah.md)](docs/usulan-masalah.md)
+- [Rancangan Program (docs/rancangan.md)](docs/rancangan.md)
+- [Laporan Akhir (docs/laporan.md)](docs/laporan.md)
+- [Dokumentasi Pengujian (docs/pengujian.md)](docs/pengujian.md)
+- [Catatan Proses (docs/catatan-proses.md)](docs/catatan-proses.md)
+- [Pernyataan Penggunaan AI (docs/penggunaan-ai.md)](docs/penggunaan-ai.md)
+
+---
+
+## 5. Video Presentasi
+
+Demonstrasi alur utama program, penjelasan potongan kode inti, serta kendala selama pengembangan dapat ditonton melalui tautan berikut:
+
+- Link Video Presentasi: [Tonton Video Presentasi SIPEKA BETE (Maksimal 3 Menit)](https://isi-link-video-youtube-atau-gdrive-di-sini)
+
+---
+
+- Keterbatasan Program: Program belum memiliki fitur penyimpanan data permanen ke berkas eksternal (.txt atau .csv), belum mendukung fitur ubah (edit) dan hapus satuan entri data, serta menggunakan batas toleransi 0.001 Rupiah untuk status STABIL.
+- Sumber Pustaka dan Kode: Program ini murni ditulis menggunakan satu pustaka standar bahasa C yaitu stdio.h tanpa pustaka tambahan. Seluruh pengolahan teks, pengurutan Bubble Sort, dan pencarian Linear Search diimplementasikan secara mandiri.
