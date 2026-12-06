@@ -48,8 +48,6 @@ SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa 
 
 ---
 
-## 3. Lingkungan Pengujian dan Cara Menjalankan Program
-
 ### Spesifikasi Lingkungan
 - Sistem Operasi: Ubuntu Linux (kompatibel juga dengan distribusi Linux lain, macOS, maupun Windows dengan GCC/MinGW)
 - Compiler: GCC (GNU Compiler Collection)
@@ -100,8 +98,6 @@ Seluruh dokumen pendukung pengembangan proyek tersimpan di dalam folder docs/:
 - [Pernyataan Penggunaan AI](docs/penggunaan-ai.md)
 
 ---
-
-## 5. Video Presentasi
 
 Demonstrasi alur utama program, penjelasan potongan kode inti, serta kendala selama pengembangan dapat ditonton melalui tautan berikut:
 
