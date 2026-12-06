@@ -4,16 +4,15 @@
 - **Nama Lengkap:** Firmansah Hijriyah Alimudin
 - **Kelas:** MKB-1B
 ---
+## A. PENDAHULUAN
 
-## 1. Analisis Masalah
-
-### 1.1 Konteks dan Calon Pengguna
+### Latar Belakang
 Dalam aktivitas sehari-hari, mahasiswa maupun masyarakat umum kerap melakukan transaksi lintas mata uang, seperti membeli perangkat lunak, membayar layanan berlangganan digital internasional, berbelanja barang hobi impor berdenominasi Dolar Amerika (USD) atau Yen Jepang (JPY), hingga menyiapkan dana perjalanan ke luar negeri. Calon pengguna program ini adalah mahasiswa dan pelaku transaksi digital mandiri yang membutuhkan aplikasi terminal ringan untuk mencatat dan mengevaluasi pergerakan nilai tukar Rupiah (IDR) terhadap mata uang asing.
 
 ### 1.2 Kesulitan dan Penanganan Saat Ini
 Nilai tukar mata uang asing bersifat fluktuatif setiap harinya. Ketika pengguna hanya melihat angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit menilai apakah posisi Rupiah sedang menguat atau melemah. Selama ini, pengecekan dilakukan secara terpisah melalui mesin pencari lalu dihitung satu per satu memakai kalkulator biasa, sehingga kurang efisien ketika pengguna ingin membandingkan daya beli Rupiah terhadap beberapa mata uang asing sekaligus.
 
-### 1.3 Bukti Tahap *Empathize*
+### 1.3 Bukti Tahap Empathize
 Berdasarkan pengamatan dan percakapan singkat dengan dua rekan mahasiswa yang rutin bertransaksi digital dalam mata uang USD dan JPY, diketahui bahwa mereka sering kali menunda atau justru terburu-buru melakukan pembayaran karena tidak memiliki catatan perbandingan kurs harian. Mereka membutuhkan program sederhana yang dapat langsung menghitung persentase perubahan kurs serta mensimulasikan perkiraan mata uang asing yang diperoleh dari satu nominal Rupiah tertentu.
 
 ---
