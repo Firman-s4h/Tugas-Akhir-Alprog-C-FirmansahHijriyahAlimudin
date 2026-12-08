@@ -8,9 +8,9 @@
 
 ## Tahap 1: Pencarian Topik Awal dan Pembuatan Repositori GitHub
 - Tanggal: 27 – 30 November 2026
-- Pekerjaan: Mencari dan menetapkan topik awal proyek yaitu *Sistem Prioritas Tugas & Deadline Kuliah* pada tanggal 27 November 2026, membuat akun GitHub `Firman-s4h`, serta mempelajari konsep pemrograman modular dan mulai menyusun purwarupa kode C di VS Code hingga tanggal 30 November 2026.
-- Kendala: Pada tahap eksplorasi awal di VS Code, sempat mengalami kendala kompilasi akibat penggunaan spasi pada penamaan berkas sumber serta masalah *input buffer* `scanf()` yang melewatkan pembacaan string fgets().
-- Keputusan: Diputuskan untuk membiasakan penamaan berkas tanpa spasi (main.c) dan membuat fungsi bantu pembersih *buffer* (bersihkanBuffer()).
+- Pekerjaan: Mencari dan menetapkan topik awal proyek yaitu Sistem Prioritas Tugas & Deadline Kuliah pada tanggal 27 November 2026, membuat akun GitHub Firman-s4h, serta mempelajari konsep pemrograman modular dan mulai menyusun purwarupa kode C di VS Code hingga tanggal 30 November 2026.
+- Kendala: Pada tahap eksplorasi awal di VS Code, sempat mengalami kendala kompilasi akibat penggunaan spasi pada penamaan berkas sumber serta masalah _input buffer_ `scanf()` yang melewatkan pembacaan string fgets().
+- Keputusan: Diputuskan untuk membiasakan penamaan berkas tanpa spasi (main.c) dan membuat fungsi bantu pembersih _buffer_ (bersihkanBuffer()).
 - Perubahan yang Dibuat: Tersusunnya kerangka dasar struktur `struct`, fungsi input-output tervalidasi, serta terbentuknya akun GitHub pribadi Firman-s4h sebagai tempat penyimpanan proyek.
 
 ---
