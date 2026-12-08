@@ -107,8 +107,7 @@ Demonstrasi alur utama program, penjelasan potongan kode inti, serta kendala sel
 
 - Keterbatasan Program: Program belum memiliki fitur penyimpanan data permanen ke berkas eksternal (.txt atau .csv), belum mendukung fitur ubah (edit) dan hapus satuan buah data, serta menggunakan batas toleransi 0.001 Rupiah untuk status STABIL.
 
-- Sumber Pustaka dan Referensi Belajar
-Program ini murni ditulis menggunakan satu pustaka standar bahasa C yaitu stdio.h tanpa pustaka tambahan. Referensi yang digunakan untuk memahami konsep dan menyusun implementasi manual meliputi:
+- Sumber Pustaka dan Referensi Belajar: Program ini murni ditulis menggunakan satu pustaka standar bahasa C yaitu stdio.h tanpa pustaka tambahan. Referensi yang digunakan untuk memahami konsep dan menyusun implementasi manual meliputi:
 
 1. Pointer dan Struct dalam Bahasa C untuk _pass-by-reference_ pada evaluasiKurs, contohData, dan tambahKurs):
    - Dokumentasi Pointer Bahasa C (cppreference): https://en.cppreference.com/w/c/language/pointer
