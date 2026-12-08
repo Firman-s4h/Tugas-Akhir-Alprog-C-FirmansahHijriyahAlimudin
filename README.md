@@ -110,15 +110,15 @@ Demonstrasi alur utama program, penjelasan potongan kode inti, serta kendala sel
 - Sumber Pustaka dan Referensi Belajar
 Program ini murni ditulis menggunakan satu pustaka standar bahasa C yaitu stdio.h tanpa pustaka tambahan. Referensi yang digunakan untuk memahami konsep dan menyusun implementasi manual meliputi:
 
-1. Pointer dan Struct dalam Bahasa C (untuk pass-by-reference pada evaluasiKurs, contohData, dan tambahKurs):
-   - Dokumentasi Pointer Bahasa C (cppreference): [https://en.cppreference.com/w/c/language/pointer]
-   - Dokumentasi Struct Bahasa C (cppreference): [https://en.cppreference.com/w/c/language/struct]
-2. Tabel Karakter ASCII (untuk konversi huruf kapital dan huruf kecil manual melalui selisih nilai desimal 32 pada tambahKurs dan samakanTeks):
+1. Pointer dan Struct dalam Bahasa C untuk _pass-by-reference_ pada evaluasiKurs, contohData, dan tambahKurs):
+   - Dokumentasi Pointer Bahasa C (cppreference): https://en.cppreference.com/w/c/language/pointer
+   - Dokumentasi Struct Bahasa C (cppreference): https://en.cppreference.com/w/c/language/struct
+2. Tabel Karakter ASCII untuk mengonversi huruf kapital dan huruf kecil manual melalui selisih nilai desimal 32 pada tambahKurs dan samakanTeks:
    - Referensi Tabel Karakter ASCII: https://www.asciitable.com/
-3. Penanganan Input Buffer, fgets(), getchar(), dan stdin (untuk mencegah input terlewati setelah scanf pada clearBuffer dan inputTeks):
+3. Penanganan Input Buffer, fgets(), getchar(), dan stdin untuk mencegah input terlewati setelah scanf pada clearBuffer dan inputTeks:
    - Dokumentasi fgets() dan stdin (cppreference): https://en.cppreference.com/w/c/io/fgets
    - Dokumentasi getchar() (cppreference): https://en.cppreference.com/w/c/io/getchar
    - Panduan Membersihkan Input Buffer di C (GeeksforGeeks): https://www.geeksforgeeks.org/clearing-the-input-buffer-in-cc/
-4. Algoritma Pengurutan dan Pencarian Manual (untuk implementasi urutkanKurs dan mencariKurs):
+4. Algoritma Pengurutan dan Pencarian Manual untuk mengimplementasikan urutkanKurs dan mencariKurs:
    - Konsep Algoritma Bubble Sort (GeeksforGeeks): https://www.geeksforgeeks.org/bubble-sort-algorithm/
    - Konsep Algoritma Linear Search (GeeksforGeeks): https://www.geeksforgeeks.org/linear-search/
