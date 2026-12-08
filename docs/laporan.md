@@ -64,7 +64,7 @@ Pengurutan data pada fungsi urutkanKurs() diimplementasikan secara manual menggu
 3. Dilengkapi variabel penanda tukar (early exit) sehingga perulangan langsung berhenti apabila daftar kurs sudah berada dalam urutan yang tepat.
 
 ### 4.3 Alasan Pemilihan Linear Search
-Pencarian data pada fungsi cariKurs() diimplementasikan secara manual menggunakan Linear Search yang dipadukan dengan fungsi cocokTeks(). Algoritma ini dipilih karena:
+Pencarian data pada fungsi mencariKurs() diimplementasikan secara manual menggunakan Linear Search yang dipadukan dengan fungsi cocokTeks(). Algoritma ini dipilih karena:
 1. Pengguna dapat melakukan pencarian kapan saja tanpa wajib mengurutkan data terlebih dahulu (berbeda dengan binary search yang mengharuskan array terurut berdasarkan kunci pencarian).
 2. Mendukung pencarian pada dua atribut sekaligus (kode maupun nama_valas) serta pencocokan potongan kata (partial match) tanpa membedakan huruf kapital dan huruf kecil.
 
