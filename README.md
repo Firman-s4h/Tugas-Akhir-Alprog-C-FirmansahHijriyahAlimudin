@@ -99,7 +99,7 @@ Seluruh dokumen pendukung pengembangan proyek tersimpan di dalam folder docs/:
 
 ---
 
-- Link Video Presentasi (GDrive): [(Folder Video Presentasi SIPEKA BETE)](https://drive.google.com/drive/folders/1FIG0yx7uCh-Bswrb7isJaw-4Aa0AobhM)]
+- Link Video Presentasi (GDrive): [(Folder Video Presentasi SIPEKA BETE)](https://drive.google.com/drive/folders/1FIG0yx7uCh-Bswrb7isJaw-4Aa0AobhM)
 
 ---
 
