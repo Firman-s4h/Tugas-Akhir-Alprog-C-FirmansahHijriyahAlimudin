@@ -14,11 +14,11 @@ Mahasiswa maupun masyarakat umum yang sesekali bertransaksi lintas mata uang sep
 - Pelaku Transaksi Digital
 
 ### Solusi yang Ditawarkan
-SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa C yang membantu pengguna mencatat dan mengevaluasi perubahan kurs harian berbagai mata uang asing terhadap Rupiah. Program secara otomatis menghitung selisih nominal, persentase perubahan, serta menentukan posisi Rupiah (MENGUAT, MELEMAH, atau STABIL). Pengguna juga dapat melihat rekapitulasi pergerakan pasar harian, menjalankan simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus, serta mengurutkan dan mencari data kurs dengan cepat.
+SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa C yang membantu pengguna mencatat dan mengevaluasi perubahan kurs harian berbagai mata uang asing terhadap Rupiah. Program secara otomatis menghitung selisih nominal, persentase perubahan, serta menentukan posisi Rupiah (MENGUAT, MELEMAH, atau STABIL). Pengguna juga dapat melihat ringkasan pergerakan pasar harian, menjalankan simulasi konversi satu nominal Rupiah ke seluruh mata uang yang tersimpan sekaligus, serta mengurutkan dan mencari data kurs dengan cepat.
 
 ### Batasan Program
-1. Program berjalan secara luring (offline) di terminal tanpa koneksi internet atau basis data, sehingga nilai kurs diinput secara manual menggunakan data simulasi.
-2. Penyimpanan data bersifat sementara di dalam memori utama (RAM) selama program dijalankan dan akan kembali ke 5 data awal saat program ditutup.
+1. Program berjalan secara offline di terminal tanpa koneksi internet atau basis data, sehingga nilai kurs diinput secara manual menggunakan data simulasi.
+2. Penyimpanan data bersifat sementara di dalam memori utama (Random Access Memory) selama program dijalankan dan akan kembali ke 5 data awal saat program ditutup.
 3. Kapasitas maksimal penyimpanan dibatasi sebanyak 30 mata uang asing (MAX_KURS = 30).
 4. Acuan nilai tukar menggunakan satu nilai kurs harian untuk setiap valas (tidak memisahkan selisih kurs jual dan kurs beli).
 
@@ -67,8 +67,8 @@ PROGRAM SIPEKA BETE: PEMANTAU KURS ASING
 1. Tambah Data Kurs
 2. Tampilkan Daftar Kurs
 3. Analisis & Simulasi Konversi
-4. Urutkan Kurs (Bubble Sort)
-5. Cari Kurs (Linear Search)
+4. Urutkan Kurs
+5. Cari Kurs 
 6. Reset Data
 0. Keluar
 Pilih menu (0-6): 2 //sebagai input
