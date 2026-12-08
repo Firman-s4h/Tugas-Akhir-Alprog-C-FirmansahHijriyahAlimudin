@@ -8,13 +8,13 @@
 ## 1. Analisis Masalah
 
 ### 1.1 Konteks dan Calon Pengguna
-Dalam aktivitas sehari-hari, mahasiswa maupun masyarakat umum kerap bersinggungan dengan transaksi lintas mata uang, seperti pembelian perangkat lunak, pembayaran layanan berlangganan digital internasional, berbelanja barang hobi impor berdenominasi Dolar Amerika (USD) atau Yen Jepang (JPY), hingga menyiapkan dana perjalanan ke luar negeri. Calon pengguna program ini adalah mahasiswa dan pelaku transaksi digital mandiri yang membutuhkan aplikasi terminal ringan untuk mencatat dan mengevaluasi pergerakan nilai tukar Rupiah (IDR) terhadap mata uang asing.
+Dalam aktivitas sehari-hari, mahasiswa maupun masyarakat umum kerap bersinggungan dengan transaksi lintas mata uang, seperti pembelian perangkat lunak, pembayaran layanan berlangganan digital internasional, berbelanja barang hobi impor berdenominasi Dolar Amerika atau Yen Jepang, hingga menyiapkan dana perjalanan ke luar negeri. Calon pengguna program ini adalah mahasiswa dan pelaku transaksi digital mandiri yang membutuhkan aplikasi terminal ringan untuk mencatat dan mengevaluasi pergerakan nilai tukar Rupiah terhadap mata uang asing.
 
 ### 1.2 Kesulitan dan Penanganan Saat Ini
-Nilai tukar mata uang asing bersifat fluktuatif setiap harinya. Ketika pengguna hanya melihat angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit menilai apakah posisi Rupiah sedang menguat atau melemah. Selama ini, pengecekan dilakukan secara terpisah melalui mesin pencari lalu dihitung satu per satu memakai kalkulator biasa, sehingga kurang efisien ketika pengguna ingin membandingkan daya beli Rupiah terhadap beberapa mata uang asing sekaligus.
+Nilai tukar mata uang asing berubah-ubah setiap harinya. Ketika pengguna hanya melihat angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit menilai apakah posisi Rupiah sedang menguat atau melemah. Selama ini, pengecekan dilakukan secara terpisah melalui mesin pencari lalu dihitung satu per satu memakai kalkulator biasa, sehingga kurang efisien ketika pengguna ingin membandingkan daya beli Rupiah terhadap beberapa mata uang asing sekaligus.
 
 ### 1.3 Bukti Tahap Empathize
-Berdasarkan pengamatan dan percakapan singkat dengan dua rekan mahasiswa yang rutin bertransaksi digital dalam mata uang USD dan JPY, diketahui bahwa mereka sering kali menunda atau justru terburu-buru melakukan pembayaran karena tidak memiliki catatan perbandingan kurs harian. Mereka membutuhkan program sederhana yang dapat langsung menghitung persentase perubahan kurs serta mensimulasikan perkiraan mata uang asing yang diperoleh dari satu nominal Rupiah tertentu.
+Berdasarkan pengamatan dan percakapan singkat dengan seorang mahasiswa luar negeri dan juga pelaku transaksi digital contohnya seperti wisatawan yang ingin bermain ke Indonesia dan memerlukan gambaran nilai mata uang mereka terhadap kurs rupiah, membantu mereka merencanakan perjalanan. selain itu juga berguna buat masyarakat Indonesia yang ingin berpergian ke luar negeri dan mengecek nilai-nilai kurs asing dengan menggunakan program SIPEKA BETE.
 
 ---
 
@@ -38,24 +38,24 @@ Program merepresentasikan setiap entitas mata uang asing menggunakan tipe data b
 ```c
 typedef struct {
     char kode[10], nama_valas[35], status_rupiah[15];
-    double kurs_kemarin, kurs_hari_ini, selisih_rp, persen_ubah;
+    double kurs_kemarin, kurs_sekarang, selisih_rp, persen_ubah;
 } KursValas;
 ```
 
 ### 3.2 Pembagian Fungsi Modular
 Selain fungsi main() yang mengendalikan alur menu berulang (do-while), program dipecah menjadi 14 fungsi buatan sendiri dengan pembagian tanggung jawab yang jelas:
-- Modul Pengolahan Teks Manual dan Buffer: clearBuffer(), salinTeks(), samaTeks(), dan cocokTeks() untuk menggantikan fungsi manipulasi string dan konversi huruf ASCII tanpa bergantung pada pustaka tambahan.
-- Modul Validasi Input: inputTeks(), inputTeksWajib(), dan inputAngkaPositif() untuk mencegah input kosong maupun nilai di luar rentang.
-- Modul Inisialisasi dan Input/Output: muatDataContoh(), tambahKurs(), dan tampilkanKurs().
-- Modul Pengolahan Data Bermakna: evaluasiKurs() untuk menghitung selisih, persentase perubahan, dan klasifikasi status Rupiah; serta analisisDanSimulasi() untuk rekapitulasi tren pasar dan simulasi konversi nominal Rupiah ke seluruh valas.
-- Modul Pengurutan dan Pencarian: urutkanKurs() dan cariKurs().
+- Modul Pengolahan Teks Manual dan Buffer: clearBuffer(), salinTeks(), teksSama(), dan samakanTeks() untuk menggantikan fungsi manipulasi string dan konversi huruf ASCII tanpa bergantung pada pustaka tambahan.
+- Modul Validasi Input: inputTeks(), periksaInput(), dan inputAngkaPositif() untuk mencegah input kosong maupun nilai di luar rentang.
+- Modul Inisialisasi dan Input/Output: contohData(), tambahKurs(), dan tampilkanKurs().
+- Modul Pengolahan Data Bermakna: evaluasiKurs() untuk menghitung selisih, persentase perubahan, dan klasifikasi status Rupiah; serta analisisSimulasi() untuk rekapitulasi tren pasar dan simulasi konversi nominal Rupiah ke seluruh valas.
+- Modul Pengurutan dan Pencarian: urutkanKurs() dan mencariKurs().
 
 ---
 
 ## 4. Algoritma dan Alasan Pemilihan Metode
 
 ### 4.1 Algoritma Pengolahan Data
-Dalam nilai tukar terhadap Rupiah, penurunan angka kurs valas (kurs_hari_ini < kurs_kemarin) berarti posisi Rupiah menguat karena dibutuhkan lebih sedikit Rupiah untuk memperoleh 1 unit mata uang asing. Sebaliknya, kenaikan kurs valas berarti Rupiah melemah. Program menghitung selisih nominal (kurs_hari_ini - kurs_kemarin) dan persentase perubahan harian ((selisih_rp / kurs_kemarin) * 100.0). Pada fitur simulasi konversi, nominal Rupiah yang diinput pengguna dibagi dengan kurs_hari_ini dan dibandingkan terhadap kurs_kemarin untuk menunjukkan selisih nilai valas yang didapat.
+Dalam nilai tukar terhadap Rupiah, penurunan angka kurs valas (kurs_sekarang < kurs_kemarin) berarti posisi Rupiah menguat karena dibutuhkan lebih sedikit Rupiah untuk memperoleh 1 unit mata uang asing. Sebaliknya, kenaikan kurs valas berarti Rupiah melemah. Program menghitung selisih nominal (kurs_sekarang - kurs_kemarin) dan persentase perubahan harian ((selisih_rp / kurs_kemarin) * 100.0). Pada fitur simulasi konversi, nominal Rupiah yang diinput pengguna dibagi dengan kurs_hari_ini dan dibandingkan terhadap kurs_kemarin untuk menunjukkan selisih nilai valas yang didapat.
 
 ### 4.2 Alasan Pemilihan Bubble Sort
 Pengurutan data pada fungsi urutkanKurs() diimplementasikan secara manual menggunakan Bubble Sort dengan dua pilihan kriteria: berdasarkan nilai kurs hari ini tertinggi ke terendah (descending) dan berdasarkan penguatan Rupiah terbesar (ascending pada persen_ubah). Algoritma ini dipilih karena:
