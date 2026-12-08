@@ -40,10 +40,10 @@ SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa 
 | Konsep Pemrograman | Implementasi dan Nama Elemen | Lokasi Berkas |
 | :--- | :--- | :--- |
 | struct dan array of struct | typedef struct { ... } KursValas; dan KursValas daftar[MAX_KURS]; (kapasitas 30, dilengkapi 5 data contoh awal pada muatDataContoh()) | [src/main.c](src/main.c) |
-| Fungsi Modular (minimal 4 fungsi) | 14 fungsi buatan sendiri di luar main(): clearBuffer(), salinTeks(), samaTeks(), inputTeks(), inputTeksWajib(), inputAngkaPositif(), cocokTeks(), evaluasiKurs(), muatDataContoh(), tampilkanKurs(), tambahKurs(), analisisDanSimulasi(), urutkanKurs(), dan cariKurs() | [src/main.c](src/main.c) |
-| Pengolahan Data Bermakna | evaluasiKurs() untuk menghitung selisih Rupiah, persentase perubahan, dan status (MENGUAT/MELEMAH/STABIL), serta analisisDanSimulasi() untuk rekap tren pasar dan simulasi konversi | [src/main.c](src/main.c) |
+| Fungsi Modular (minimal 4 fungsi) | 14 fungsi buatan sendiri di luar main(): clearBuffer(), salinTeks(), teksSama(), inputTeks(), periksaInput(), inputAngkaPositif(), samakanTeks(), evaluasiKurs(), contohData(), tampilkanKurs(), tambahKurs(), analisisSimulasi(), urutkanKurs(), dan mencariKurs() | [src/main.c](src/main.c) |
+| Pengolahan Data Bermakna | evaluasiKurs() untuk menghitung selisih Rupiah, persentase perubahan, dan status (MENGUAT/MELEMAH/STABIL), serta analisisSimulasi() untuk rekap tren pasar dan simulasi konversi | [src/main.c](src/main.c) |
 | Algoritma Sorting Manual | urutkanKurs() menggunakan algoritma Bubble Sort manual dengan optimasi penghentian dini (tukar) tanpa fungsi pustaka bawaan | [src/main.c](src/main.c) |
-| Algoritma Searching Manual | cariKurs() menggunakan algoritma Linear Search manual dengan pencocokan substring case-insensitive (cocokTeks()) | [src/main.c](src/main.c) |
+| Algoritma Searching Manual | mencariKurs() menggunakan algoritma Linear Search manual dengan pencocokan substring case-insensitive (samakanTeks()) | [src/main.c](src/main.c) |
 | Validasi dan Menu Berulang | Perulangan menu utama do-while di dalam main(), pembersihan buffer (clearBuffer()), serta validasi input wajib, angka positif, dan batas array | [src/main.c](src/main.c) |
 
 ---
@@ -76,12 +76,12 @@ Pilih menu (0-6): 2 //sebagai input
 //output:
 
 No  | Kode  | Nama Mata Uang          | Kurs Kemarin  | Kurs Hari Ini | Selisih     | Ubah (%) | Status
-----------------------------------------------------------------------------------------------------
-1   | USD   | Dolar Amerika Serikat   | Rp   15950.00 | Rp   15820.00 |     -130.00 |   -0.82% | MENGUAT
-2   | JPY   | Yen Jepang              | Rp     104.50 | Rp     106.20 |       +1.70 |   +1.63% | MELEMAH
-3   | EUR   | Euro Uni Eropa          | Rp   17200.00 | Rp   17050.00 |     -150.00 |   -0.87% | MENGUAT
-4   | SGD   | Dolar Singapura         | Rp   11850.00 | Rp   11850.00 |       +0.00 |   +0.00% | STABIL
-5   | MYR   | Ringgit Malaysia        | Rp    3580.00 | Rp    3620.00 |      +40.00 |   +1.12% | MELEMAH
+--------------------------------------------------------------------------------------------------------
+1   | USD   | Dolar Amerika Serikat   | Rp   18386.20 | Rp   18374.85 |      -11.35 |   -0.06% | MENGUAT
+2   | JPY   | Yen Jepang              | Rp     114.40 | Rp     114.55 |       +0.15 |   +0.13% | MELEMAH
+3   | EUR   | Euro Uni Eropa          | Rp   19943.00 | Rp   19962.00 |      +19.00 |   +0.10% | MELEMAH 
+4   | SGD   | Dolar Singapura         | Rp   14192.95 | Rp   14208.40 |      +15.45 |   +0.11% | MELEMAH 
+5   | MYR   | Ringgit Malaysia        | Rp    4390.05 | Rp    4412.33 |      +22.28 |   +0.51% | MELEMAH 
 ```
 contoh di atas adalah untuk menampilkan daftar kurs dari data yang sudah diinput, dengan catatan 5 data di atas otomatis langsung ada ya karena memang disengaja.
 selain itu ada contoh lain seperti menambahkan data pada pilihan menu 1, menganalisis dan melakukan simulasi konversi pada menu 3, mengurutkan kurs pada pilihan menu 4, mencari kurs pada pilihan menu 5, reset atau menghapus semua data pada pilihan menu 6, dan keluar dari program pada pilihan menu 0.
