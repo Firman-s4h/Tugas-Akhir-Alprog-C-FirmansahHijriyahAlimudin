@@ -11,7 +11,7 @@ Masalah ini terjadi dalam aktivitas transaksi digital lintas negara maupun persi
 ## 2. Masalah dan Cara Penanganan Saat Ini
 Pengguna yang ingin bertransaksi dengan mata uang asing sering kali kesulitan menilai apakah momen saat ini tepat untuk menukarkan Rupiah (IDR). Jika hanya melihat satu angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit mengetahui seberapa besar persentase penguatan atau pelemahan Rupiah. Selama ini, pengguna mengecek kurs secara terpisah melalui mesin pencari lalu menghitung perkiraan konversi satu per satu memakai kalkulator biasa, sehingga kurang praktis ketika ingin membandingkan beberapa mata uang sekaligus dan rawan salah hitung.
 
-## 3. Bukti Tahap Empathize
+## 3. Bukti Empathize
 Berdasarkan pengamatan dan percakapan singkat dengan dua rekan mahasiswa yang sering *top-up* untuk video game dan barang hobi dari luar negeri, mereka mengeluhkan bahwa nominal tagihan dalam Rupiah sering kali terasa lebih mahal dari perkiraan karena tidak memantau tren kenaikan kurs valas dalam dua hari terakhir. Mereka membutuhkan alat pencatat sederhana yang dapat langsung menghitung persentase perubahan kurs serta mensimulasikan berapa mata uang asing yang didapat dari sejumlah uang Rupiah yang mereka miliki.
 
 ## 4. Solusi dan Manfaat Program
