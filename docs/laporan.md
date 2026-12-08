@@ -13,7 +13,7 @@ Dalam aktivitas sehari-hari, mahasiswa maupun masyarakat umum kerap bersinggunga
 ### 1.2 Kesulitan dan Penanganan Saat Ini
 Nilai tukar mata uang asing berubah-ubah setiap harinya. Ketika pengguna hanya melihat angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit menilai apakah posisi Rupiah sedang menguat atau melemah. Selama ini, pengecekan dilakukan secara terpisah melalui mesin pencari lalu dihitung satu per satu memakai kalkulator biasa, sehingga kurang efisien ketika pengguna ingin membandingkan daya beli Rupiah terhadap beberapa mata uang asing sekaligus.
 
-### 1.3 Bukti Tahap Empathize
+### 1.3 Bukti Empathize
 Berdasarkan pengamatan dan percakapan singkat dengan seorang mahasiswa luar negeri dan juga pelaku transaksi digital contohnya seperti wisatawan yang ingin bermain ke Indonesia dan memerlukan gambaran nilai mata uang mereka terhadap kurs rupiah, membantu mereka merencanakan perjalanan. selain itu juga berguna buat masyarakat Indonesia yang ingin berpergian ke luar negeri dan mengecek nilai-nilai kurs asing dengan menggunakan program SIPEKA BETE.
 
 ---
