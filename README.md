@@ -99,9 +99,7 @@ Seluruh dokumen pendukung pengembangan proyek tersimpan di dalam folder docs/:
 
 ---
 
-Demonstrasi alur utama program, penjelasan potongan kode inti, serta kendala selama pengembangan dapat ditonton melalui tautan berikut:
-
-- Link Video Presentasi: [Tonton Video Presentasi SIPEKA BETE (Maksimal 3 Menit)](https://isi-link-video-youtube-atau-gdrive-di-sini)
+- Link Video Presentasi (GDrive): [Video Presentasi SIPEKA BETE)]([https://isi-link-video-youtube-atau-gdrive-di-sini](https://drive.google.com/drive/folders/1FIG0yx7uCh-Bswrb7isJaw-4Aa0AobhM))
 
 ---
 
