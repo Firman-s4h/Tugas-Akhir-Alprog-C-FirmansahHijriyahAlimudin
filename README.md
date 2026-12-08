@@ -6,7 +6,7 @@
 ---
 
 ### Ringkasan Masalah
-Mahasiswa maupun masyarakat umum yang sesekali bertransaksi lintas mata uang—seperti membeli perangkat lunak, berlangganan layanan digital berdenominasi Dolar atau Yen, membeli barang impor, maupun menyiapkan dana perjalanan ke luar negeri—sering kali kesulitan menilai pergerakan nilai tukar Rupiah secara praktis. Jika hanya melihat satu angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit mengetahui apakah posisi Rupiah sedang menguat atau melemah. Selain itu, menghitung perkiraan hasil penukaran Rupiah ke beberapa mata uang asing secara manual memakan waktu dan rawan salah hitung.
+Mahasiswa maupun masyarakat umum yang sesekali bertransaksi lintas mata uang seperti membeli game, _top-up_ video game, berlangganan layanan digital seperti Spotify yang di mana berdenominasi Dolar atau Yen, membeli barang impor, maupun menyiapkan dana perjalanan ke luar negeri sering kali kesulitan menilai pergerakan nilai tukar Rupiah secara praktis. Jika hanya melihat satu angka kurs hari ini tanpa membandingkannya dengan hari sebelumnya, pengguna sulit mengetahui apakah posisi Rupiah sedang menguat atau melemah. Selain itu, menghitung perkiraan hasil penukaran Rupiah ke beberapa mata uang asing secara manual memakan waktu dan rawan salah hitung.
 
 ### Calon Pengguna
 - Mahasiswa
