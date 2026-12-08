@@ -24,6 +24,6 @@ program memliki batasan pada hal-hal berikut:
 3. Menggunakan satu nilai kurs harian untuk setiap valas (tidak memisahkan kurs jual dan kurs beli).
 
 ## 6. Rencana Struktur Data, Sorting, dan Searching
-- Rencana Struktur Data: Menggunakan array of struct KursValas yang menyimpan atribut kode, nama_valas, status_rupiah, kurs_kemarin, kurs_hari_ini, selisih_rp, dan persen_ubah dengan kapasitas 30 elemen serta 5 data contoh awal.
+- Rencana Struktur Data: Menggunakan array of struct KursValas yang menyimpan atribut kode, nama_valas, status_rupiah, kurs_kemarin, kurs_sekarang, selisih_rp, dan persen_ubah dengan kapasitas 30 elemen serta 5 data contoh awal.
 - Rencana Sorting: Menggunakan algoritma Bubble Sort buatan sendiri untuk mengurutkan daftar mata uang berdasarkan kurs hari ini tertinggi ke terendah atau berdasarkan persentase penguatan Rupiah terbesar.
 - Rencana Searching: Menggunakan algoritma Linear Search buatan sendiri untuk mencari informasi kurs berdasarkan kode mata uang (misalnya USD, JPY) maupun potongan nama mata uang tanpa membedakan huruf besar dan kecil.
