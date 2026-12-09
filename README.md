@@ -1,6 +1,6 @@
 # SIPEKA BETE: Sistem Pemantau Kurs Asing Berbasis Terminal
 
-- Nama : Firmansah Hijriyah Alimudin
+- Nama: Firmansah Hijriyah Alimudin
 - Kelas: MKB-1B
 
 ---
