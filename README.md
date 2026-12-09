@@ -51,6 +51,7 @@ SIPEKA BETE adalah program berbasis terminal (Command Line Interface) berbahasa 
 ### Spesifikasi Lingkungan
 - Sistem Operasi: Ubuntu Linux (kompatibel juga dengan distribusi Linux lain, macOS, maupun Windows dengan GCC/MinGW)
 - Compiler: GCC (GNU Compiler Collection)
+- Editor Kode: Visual Studio Code
 
 ### Perintah Kompilasi dan Eksekusi
 Buka terminal pada direktori utama repositori ini, lalu jalankan perintah berikut:
